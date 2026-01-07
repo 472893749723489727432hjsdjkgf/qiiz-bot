@@ -6,3 +6,4 @@
 ## вставьте свой ключ в переменную TOKEN в файле main.py вместо API-KEY
 ## билдим контейнер: docker build -t bot .
 ## запуск контейнера docker run bot
+## оригинал бота: @quizbot1234Botbot
